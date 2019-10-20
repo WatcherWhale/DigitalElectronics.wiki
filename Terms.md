@@ -93,3 +93,42 @@ while(Condition)
     // Do something until the condition is proven true
 }
 ```
+## From vhdl
+### Ports
+These are inputs and outputs for the current component. These can be set from a parent component(component containing the current component) (inputs) or the current component (outputs).
+
+```vhdl
+component AComponent
+Port (
+    Input: in integer;
+    Output: out integer);
+end component;
+```
+
+## Generics
+These are inputs for the component but can only be set one time before compilation (before writing a bit stream).
+Generics must also always get a default value.
+```vhdl
+component AComponent
+Generic(
+    Generic1: integer := 123;
+    Generic2: integer := 456);
+Port (
+    Input: in integer;
+    Output: out integer);
+end component;
+```
+
+### Generate statements
+Generate statements are operations to quickly generate a bunch of the same components with different generic values.
+
+These are implemented using a for loop and their port maps use array signals.
+
+```vhdl
+generateAComponents: for I in 10 downto 0 generate
+    aComponentGen : Tick
+        Generic map (Generic1 => 321, Generic3 => 654)
+        Port map (Input => InputArray(I), Output => OutputArray(I));
+end generate;
+```
+
