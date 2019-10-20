@@ -33,6 +33,44 @@ java:
 ```java
 for(int i = 0; i < 100; i++)
 {
-    //Do something 100 times
+    // Do something 100 times
+}
+```
+
+### If, else and else if (elsif)
+
+An **if** statement is something to check is a given condition is true or not (false).
+
+An **else** statement is called when the condition of the if statement is false.
+
+An **if else (elsif)** statement is checking a condition after a previous condition is proven false.
+
+**Examples:**
+
+vhdl:
+```vhdl
+if Condition1
+then
+    -- Do something if condition1 is proven to be true
+elsif Condition2
+then
+    -- Do something if condition1 is proven false and condition2 is prove true
+else
+    -- Do something if both condition1 and condition2 are proven false
+end if;
+```
+java:
+```java
+if(Condition1)
+{
+    // Do something if condition1 is proven to be true
+}
+else if(Condtion2)
+{
+    // Do something if condition1 is proven false and condition2 is prove true
+}
+else
+{
+    // Do something if both condition1 and condition2 are proven false
 }
 ```
