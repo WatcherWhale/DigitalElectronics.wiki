@@ -126,7 +126,7 @@ These are implemented using a for loop and their port maps use array signals.
 
 ```vhdl
 generateAComponents: for I in 10 downto 0 generate
-    aComponentGen : Tick
+    aComponentGen : AComponent
         Generic map (Generic1 => 321, Generic3 => 654)
         Port map (Input => InputArray(I), Output => OutputArray(I));
 end generate;
