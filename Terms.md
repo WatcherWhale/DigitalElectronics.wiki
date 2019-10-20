@@ -1,5 +1,42 @@
 # Terms
 ## From programming
+### If, else and else if (elsif)
+
+An **if** statement is something to check is a given condition is true or not (false).
+
+An **else** statement is called when the condition of the if statement is false.
+
+An **if else (elsif)** statement is checking a condition after a previous condition is proven false.
+
+**Examples:**
+
+vhdl:
+```vhdl
+if Condition1
+then
+    -- Do something if condition1 is proven to be true
+elsif Condition2
+then
+    -- Do something if condition1 is proven false and condition2 is prove true
+else
+    -- Do something if both condition1 and condition2 are proven false
+end if;
+```
+java:
+```java
+if(Condition1)
+{
+    // Do something if condition1 is proven to be true
+}
+else if(Condtion2)
+{
+    // Do something if condition1 is proven false and condition2 is prove true
+}
+else
+{
+    // Do something if both condition1 and condition2 are proven false
+}
+```
 ### Array
 An array is a type that contains multiple elements of a specified type.
 
@@ -37,40 +74,22 @@ for(int i = 0; i < 100; i++)
 }
 ```
 
-### If, else and else if (elsif)
-
-An **if** statement is something to check is a given condition is true or not (false).
-
-An **else** statement is called when the condition of the if statement is false.
-
-An **if else (elsif)** statement is checking a condition after a previous condition is proven false.
+### while loop
+A while loop is a loop that continues until a certain condition is met.
 
 **Examples:**
 
 vhdl:
 ```vhdl
-if Condition1
-then
-    -- Do something if condition1 is proven to be true
-elsif Condition2
-then
-    -- Do something if condition1 is proven false and condition2 is prove true
-else
-    -- Do something if both condition1 and condition2 are proven false
-end if;
+while Condition
+loop
+    -- Do something until the condition is proven true
+end loop;
 ```
 java:
 ```java
-if(Condition1)
+while(Condition)
 {
-    // Do something if condition1 is proven to be true
-}
-else if(Condtion2)
-{
-    // Do something if condition1 is proven false and condition2 is prove true
-}
-else
-{
-    // Do something if both condition1 and condition2 are proven false
+    // Do something until the condition is proven true
 }
 ```
