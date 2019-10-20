@@ -75,7 +75,7 @@ for(int i = 0; i < 100; i++)
 ```
 
 ### while loop
-A while loop is a loop that continues until a certain condition is met.
+A while loop is a loop that continues until a certain condition is met (or actually is not met).
 
 **Examples:**
 
@@ -90,7 +90,7 @@ java:
 ```java
 while(Condition)
 {
-    // Do something until the condition is proven true
+    // Do something until the condition is proven false
 }
 ```
 ## From vhdl
